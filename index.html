@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Check a certificate | Strata</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script><script src="check.js" defer></script>
+</head>
+<body>
+<header>
+<svg id="map" viewBox="0 0 680 360" fill="none" aria-hidden="true"></svg>
+<div class="wrap">
+<nav><div class="brand"><svg width="30" height="32" viewBox="0 0 30 32" aria-hidden="true"><path fill="#d5f58c" d="M0 9 15 1l15 8-15 8zM0 13l15 8 15-8v5l-15 8-15-8zm0 9 15 8 15-8v3l-15 7-15-7z"/></svg>Strata</div><span>Test registry</span></nav>
+<p class="kicker">MINERAL TRANSPORT</p>
+<h1>Check a certificate</h1>
+<p>Look up the current status of a private test record.</p>
+</div></header>
+<main class="wrap">
+<section class="card">
+<form id="lookup">
+<label for="key">Certificate ID</label>
+<div class="line"><input id="key" autocomplete="off" autocapitalize="characters" spellcheck="false" required placeholder="Enter the 24-character ID" maxlength="50"><button>Check status &nbsp; →</button></div>
+</form>
+<p id="note" role="status">Find the ID beside the QR code on any of the three copies.</p>
+<noscript>Enable JavaScript to check a record.</noscript>
+</section>
+<section id="result" class="card" hidden aria-live="polite">
+<fieldset><table class="main-form-table"><thead><tr><td colspan="4" class="intro">
+<h2>Strata Mineral Transport Registry</h2><h4>Independent test certificate verification<br>Private records only · No government authorisation</h4><br><h3>Test Certificate</h3></td></tr>
+<tr class="bar"><td colspan="4">Registry Status &nbsp; · &nbsp; <strong id="badge"></strong></td></tr></thead>
+<tbody id="transport"></tbody></table></fieldset>
+<fieldset><table class="main-form-table"><thead><tr class="bar"><td colspan="4">Details Of Registered Vehicle</td></tr></thead><tbody id="vehicle"></tbody></table></fieldset>
+<div class="validity" id="validity"></div>
+<p id="explain"></p>
+<p id="checked"></p>
+<div class="tools">
+<form id="unlock" hidden>
+<label for="code">Unlock details and PDF</label>
+<p>The separate PDF code is printed below the certificate ID.</p>
+<div class="line"><input id="code" type="password" required maxlength="25" autocomplete="off" placeholder="16-character PDF code"><button>Get PDF &nbsp; ↓</button></div>
+<p id="download" role="status"></p>
+</form>
+<details><summary>Compare a PDF with the original</summary>
+<p>Select the original digital file. The comparison runs on your device. A scan or reprint will have different file contents.</p>
+<input id="file" type="file" accept="application/pdf" aria-label="Choose a local PDF to compare">
+<p id="match" role="status"></p></details>
+</div>
+</section>
+<footer><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10v2"/></svg><div><b>Independent test system</b><p>This check covers Strata test records only. It does not verify a government permit or authorise transport.</p></div></footer>
+</main></body></html>
