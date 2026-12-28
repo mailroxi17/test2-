@@ -1,0 +1,392 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self'; script-src 'unsafe-inline'"><title>Strata | Offline test</title><style>/* Style sheet made by Syed Husain Abbas Abidi */
+html, body, div, span,  h1, h2, h3, h4, h5, h6, blockquote, pre, a, abbr, acronym, address, code, del, dfn, em, img, q, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {margin:0 auto;padding:0;border:0;}
+a img{border:none;}
+input::-ms-clear{display:none!important;height:0px;width:0px;}
+input::-ms-reveal{display:none!important;height:0px;width:0px;}
+body{font-family:Verdana, Arial, Helvetica, sans-serif;color:#262626;background:#F7F5EE;font-size:12px;}
+.header1{background:none repeat scroll 0 0 #254117;margin:0 auto;width:950px;text-align:center;}
+.header{background-color: #254117;margin:0 auto;width:80%;text-align:center;}
+.header img{width:950px;}
+
+.body-content {border-radius: 5px;margin: 5px auto 0;width: 950px;background: #FFFFFF;border: 1px solid #785A08;}
+.body-content1{margin:1px auto 0;width:950px;background:#FFFFFF;border:1px solid #bab9b9;padding-bottom:25px;}
+.right-panel{border-left:1px solid silver;min-height:100%;width:630px;float:right;}
+.submit-button{background:none repeat scroll 0 0 #3B5998;color:#FFFFFF;border:0 none;padding:4px 12px;clear:both;cursor:pointer;font-weight:bold;box-shadow: 3px 2px 3px #768BB7;margin-right:3px;font-family: 'lucida grande',tahoma,verdana,arial,sans-serif;font-size: 11px;}
+.submit-button:active{box-shadow: -1px 0px 0px #768BB7;}
+.reset-button{background:none repeat scroll 0 0 gray;color:#FFFFFF;border:0 none;padding:4px 12px;clear:both;cursor:pointer;font-weight:bold;box-shadow: 3px 2px 3px gray;font-family: 'lucida grande',tahoma,verdana,arial,sans-serif;font-size: 11px;}
+.reset-button:active{box-shadow:-1px 0px 0px gray;}
+.footer{color: #FFF;font-size: 13px;text-align: center;width: 100%;background: none repeat scroll 0px 0px #254117;position: fixed;bottom: 0px;}
+.footer1{color:#FFF;font-size:12px;text-align:center;width:950px;background:none repeat scroll 0 0 #8c230d;margin:0 auto;}
+.menu{background-color:#254117;border-bottom:3px solid #254117;border-top:1px solid #254117;font-weight:bold;margin:0 auto;text-align:center;}
+
+
+.inp-form{border:1px solid #ACACAC;color:#393939;height:16px;padding: 6px 6px 5px 10px;font-size:12px;font-family:Trebuchet MS;}
+.inp-form-error{border:1px solid red;color:#393939;height:16px;padding: 6px 6px 5px 10px;font-size:12px;font-family:Trebuchet MS;}
+input[type="text"]:focus, input[type="text"]:hover, input[type="password"]:focus, input[type="password"]:hover, textarea:focus, textarea:hover, select:focus, select:hover{box-shadow:0 1px 3px rgba(0, 0, 0, 0.1) inset, 0 0 8px #1D61A4;border:1px solid #1D61A4;}
+.main-form-table{font-size:13px;width:100%;}
+.main-form-table tr{height:38px;}
+.main-form-table td{padding-left:25px;}
+
+.main-form-table3{border-collapse:collapse;border-spacing:0;}
+.main-form-table3 tr{height:35px;}
+.main-form-table3 tr:hover{background-color:orange;}
+#Dispmonth{text-align:left;}
+#link:hover{background-color:#E3E3E3;text-decoration:underline;cursor:pointer;}
+.even-row{background-color:#f7f7f7;}
+.dropdown{color:#5F5F5F;cursor:pointer;height:33px;padding:5px; border:1px solid #ACACAC;width:200px;font-size:13px;font-family:Trebuchet MS;}
+.dropdown-error{color:rgb(102,102,102);cursor:pointer;height:33px;padding:5px;border:1px solid red;width:235px;font-size:13px;font-family:Trebuchet MS;}
+.bigHeading{font-size:24px;font-family:OpenSansLight;text-align:center;padding-top:15px;}
+.HideContent{display:none;}
+.tableth{background-color:maroon;color:White;}
+
+.msg-table{width:100%;border-spacing:0;}
+#message-green{margin-bottom: 5px;}
+.green-left{background: url("../images/message_green.gif") top left no-repeat;color: #6da827;font-family:Tahoma;font-weight: bold;line-height: 12px;padding: 0 0 0 20px;}
+.green-left a{color: #6da827;font-family:Tahoma;font-weight:normal;text-decoration:underline;}
+.green-right a{cursor:pointer;}
+.green-right{width:55px;}
+#message-red{margin-bottom:5px;}
+.red-left{background: url("../images/message_red.gif") top left no-repeat;color: #ce2700;font-family:Tahoma;font-weight:bold;padding: 0 0 0 20px;}
+.red-left a{color: #ce2700;font-family:Tahoma;font-weight:normal;text-decoration:underline;}
+.red-right a{cursor:pointer;}
+.red-right{width: 55px;}
+.check{margin:0 25px 10px; text-align:left; padding:10px 15px; border:1px solid #bab9b9; background-color:#f7f7f7;}
+.good{color:green;}
+.icon{padding-right:8px; float:left;}
+.bad{color:red;}
+.Curve_SubPage_SubContent {
+    border: 1px solid #A1A1A1;
+    margin: 10px auto 0px;
+    border-radius: 15px;
+    width:930px;
+}
+
+.fieldset {
+    border:1px solid #785A08;
+    font-size:14px;
+    margin-bottom:10px !important;
+    padding:5px 5px 5px 7px;
+    border-radius: 12px;
+}
+.legend {
+    border: 1px solid #785A08;
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 5px;
+    padding: 8px 12px;letter-spacing: 1px;
+}
+.BackBtn {
+    background-color: orchid;border-color:#eea236;
+    float:right;margin:5px 10px 0 0;
+}
+.BackBtn:hover {background-color: #ed9c28;border-color: #d58512;}
+
+.button {
+    border-style: none;
+    border-color: inherit;
+    border-width: medium;
+    background-color: #4CAF50; /* Green */
+    color: white;
+ 
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    height: 24px;
+}
+.btn {
+color: #fff;
+-moz-user-select: none;
+background-image: none;
+border: 1px solid transparent;
+border-radius: 4px;
+cursor: pointer;
+display: inline-block;
+font-size: 14px;
+font-weight: 400;
+/*line-height: 1.42857;*/
+line-height: 1.00000;
+margin-bottom: 0;
+padding: 6px 12px;
+text-align: center;
+vertical-align: middle;
+white-space: nowrap;
+}
+.btn:hover {
+-moz-user-select: none;
+background-image: none;
+border: 1px solid transparent;
+}
+.PrintBtn {
+    background-color: #428bca;border-color: #357ebd;
+float:right;margin:5px 10px 0 0;
+}
+.PrintBtn:hover {background-color: #3276b1;border-color: #285e8e;}</style><style>
+.imp-points p {
+margin: 0 0 5px;
+word-spacing: 2px;
+}
+.imp-points {
+margin-left: 20px;
+}
+.main-form-table td {
+font-size: 18px;
+font-family: open sans;
+padding-left:15px;
+              margin-left: 40px;
+          }
+.btnprnts{background-color: #07ab5a;
+font-size: 20px;
+border: none;
+padding: 5px 14px;
+color: white;
+font-variant: petite-caps;
+}
+.inp-form {
+height: 20px;
+padding-top: 5px;
+font-size: 16px;
+width: 198px;
+}
+.stytd{
+    font-size: 15px;
+    font-family: open sans;
+    padding-left: 15px;
+    margin-left: 40px;
+    font-weight: 100 !important;
+    border: 1px solid #c2b9b9;
+
+}
+.tdrow{font-weight: bold;background-color: #964446;padding: 2px;margin: 0;color: white;font-variant: petite-caps;}
+.dropdown {
+height: 34px;
+font-size: 14px;
+width: 217px !important;
+}
+.main-form-table {
+width: 97%;
+}
+.main-form-table tr {
+height: 47px;
+}
+.chosen-container-single .chosen-single {
+height: 34px !important;
+}
+.reloadcaptcha {
+cursor: pointer;
+height: 25px;
+vertical-align: middle;
+}
+legend {
+color: maroon;
+margin-left: -1px;
+margin-top: -33px;
+font-size: 20px;
+font-family: open sans;
+padding: 0 10px;
+border:1px solid maroon;
+}
+fieldset {
+/*width: 976px;*/
+
+border:1px solid maroon;
+}.AreaHeading{text-align:center; color: #0000; width:406px; padding: 5px 0; font-size:20px; border-radius: 4px 4px 0 0;}
+ .AreaHeadingContent{border:1px solid #523141; margin: 0 auto; width:96%;margin:0px 30px 0px 0px; padding-top: 15px;}
+.AreaBackground{background-color:#8b4513;}
+     .auto-style1 {
+         text-align: center;
+     }
+ </style></head><body><form><section>    
+    
+                  <div class="line">
+    <div class="box">
+                  <table class="main-form-table">
+                    <tbody><tr>
+                         <td colspan="4">
+                          <b>STRATA · OFFLINE TEST</b> &nbsp; <button type="button">Active</button> <button type="button">Expired</button> <button type="button">Revoked</button> <button type="button">Not found</button> <button id="privacy" type="button">Hide private fields</button>
+                  
+                             </td>
+                      
+                             </tr>
+                      </tbody></table>
+              </div>
+          </div>
+      </section>
+        <div class="body-content" align="center">
+            <fieldset>
+                <table class="main-form-table">
+                                  
+                       <tbody><tr>
+                <td style="font-weight: bold;
+padding: 6px;
+background-color: #f2f2f2;
+" class="auto-style1" colspan="4"><h2>Strata Mineral Transport Registry</h2>
+<h4>Independent demonstration with fictional transport and vehicle details<br>Test records only · No government authorisation</h4>
+<br><h3>Test Certificate</h3></td>                
+            </tr>
+             <tr style="height: auto">
+                <td class="tdrow" colspan="4" align="center"> 
+                    <span id="state">Active</span> · Test record only</td>
+            </tr>
+             <tr>
+                <td style="width: 220px;font-weight: bold;" class="stytd"> 1. Test-ID No.</td>
+                <td class="stytd">
+                   <span id="lbl_eForm_cNo">0000000000000000000</span>
+                </td>
+                   <td style="width: 220px" class="stytd">2. Licensee Id: 
+                </td>
+                <td class="stytd">
+                   <span id="lbl_LicenseId">00000000000000</span>
+                </td>
+              </tr>
+              <tr>        
+                                     <td style="width: 220px;" class="stytd">3. Name of Licensee: 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_name_of_license">SAMPLE AGGREGATES</span>
+                </td>            
+                         <td style="width: 220px" class="stytd">4. Mobile Number Of Licensee: 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_mobile_no">0000000000</span>
+                </td>
+                                 
+            </tr>          
+                <tr>
+                     <td style="width: 220px" class="stytd">5. Destination District : 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_destination_district">EAST DISTRICT</span>
+                </td>
+                  <td style="width: 220px" class="stytd">6. Licensee Details [Address,Village,(Gata/Khand),Area]: 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_licenseDetails">DEMONSTRATION QUARRY NORTH, SANDSTONE VILLAGE, SAMPLE DISTRICT, BLOCK 1, SAMPLE SITE, PLOT 12, AREA 0.90</span>
+                </td>      
+            </tr>
+                 <tr>
+                               <td style="width: 220px" class="stytd">7. Tehsil Of License: 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_tehsil">SAMPLE TEHSIL</span>
+                </td>              
+                     <td style="width: 220px" class="stytd">8. District Of License: </td>
+                <td class="stytd">
+                   <span id="lbl_district">NORTH DISTRICT</span>
+                </td>             
+            </tr>
+               <tr>                     <td style="width: 220px" class="stytd">9. Quantity Transported: </td>  
+                  <td class="stytd"><span id="lbl_qty_to_Transport_Tonne">18.5 TONNE</span>
+                </td>
+                 <td style="width: 220px" class="stytd">10. Name Of Mineral: 
+                </td>
+                <td class="stytd">
+                   <span id="lbl_type_of_mining_mineral">GRAVEL</span>
+                </td>
+            </tr>
+                   <tr>
+                <td style="width: 220px" class="stytd">11. Loading From: 
+                </td>
+                <td class="stytd">
+                   <span id="lbl_loadingfrom">TEST QUARRY</span>
+                </td>
+
+                <td style="width: 220px" class="stytd">12. Destination (Delivery Address): 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_destination_address">EASTERN SAMPLE TRANSPORT DEPOT, BAY TWO, TEST CITY</span>
+                </td>
+            </tr>
+             <tr>                 
+                <td style="width: 220px" class="stytd">13. Distance(Approx): 
+                </td>
+                <td class="stytd">
+                  <span id="lbl_distrance">65</span> K.M.
+                </td>
+                  <td style="width: 220px" class="stytd">14. Traveling Duration : 
+                </td>
+                <td class="stytd">
+                   <span id="lbl_travel_duration">3 Hr (Approx)</span>
+                </td>
+
+            </tr>
+              <tr>   
+                  
+                  <td style="width: 220px" class="stytd">15. Test-ID Generated On: 
+                </td>
+                <td class="stytd">
+                   <span id="txt_eFormC_generated_on">27-12-2026 02:50:32 PM</span>
+                </td>            
+                <td style="width: 220px" class="stytd">16. Test-ID Valid Upto: </td>
+                <td class="stytd">
+                  <span id="txt_eFormC_valid_upto">28-12-2026 09:55:32 AM</span>
+                </td>
+
+                   
+            </tr>
+              <tr>
+                         <td style="width: 220px" class="stytd">17. Selling Price(Rs per tonne): </td>
+                        <td style="width: 220px" class="stytd"><span id="lblSellingPrice">250</span></td>
+                        <td style="width: 220px" class="stytd">18.Serial Number:</td>
+                        <td style="width: 220px" class="stytd"><span id="lbl_SerialNumber">SAMPLE-001</span></td>
+                    </tr>
+                 </tbody></table>
+               </fieldset>
+         <fieldset>
+   
+        <table class="main-form-table">
+               <tbody><tr style="height: auto">
+                <td class="tdrow" colspan="4" align="center"> 
+                    Details Of Registered Vehicle</td>
+            </tr>
+            <tr>
+                  <td style="width: 220px" class="stytd">1. Registration Number :         </td>
+                <td class="stytd"> 
+                  <span id="lbl_registraton_number_of_vehicle">TESTREG111</span>
+                </td>
+                 <td style="width: 220px" class="stytd">2. Name Of Driver :       </td>
+                <td class="stytd">
+                  <span id="lbl_name_of_driver">JAMES</span>
+                </td>              
+            </tr>
+                <tr>                
+                <td style="width: 220px" class="stytd">3. Gross Vehicle Weight in Tonne:</td>
+                <td class="stytd"> <span id="lbl_rc_gvw">0</span> </td>
+                    <td class="stytd">4. Carrying capacity of vehicle in Tonne : </td>
+                  <td class="stytd"> <span id="lbl_v_cap">0</span> </td>
+            </tr>
+            <tr> 
+                  <td style="width: 220px" class="stytd">5. Mobile Number Of Driver:      </td>
+                <td class="stytd">
+                  <span id="lbl_mobile_number_of_driver">0000000000</span>
+                </td>
+            </tr>
+           
+                 
+                 </tbody></table>
+               </fieldset>
+        <div class="bigHeading">      
+           Test record expiry <span id="lbl_formValidUpTo">28-12-2026 09:55:32 AM</span>
+        </div>
+        </div>
+
+    </form><script>
+const panel=document.querySelector('.body-content'), fields=[...panel.querySelectorAll('td.stytd span')],values=fields.map(a=>a.textContent);
+const privacy=document.getElementById('privacy'),missing=document.createElement('h2');
+missing.textContent='No matching test record';missing.hidden=true;panel.after(missing);
+let masked=false;
+privacy.onclick=()=>{
+ masked=!masked;
+ for(const i of [1,2,3,5,6,7,10,11,12,13,16,17,19,22])fields[i].textContent=masked?'Protected':values[i];
+ fields[18].textContent=masked?'•••• G111':values[18];
+ privacy.textContent=masked?'Show private fields':'Hide private fields';
+};
+for(const b of document.querySelectorAll('button:not(#privacy)'))b.onclick=()=>{
+ const s=b.textContent;
+ document.getElementById('state').textContent=s;
+ panel.hidden=privacy.disabled=s==='Not found';missing.hidden=!panel.hidden;
+ const date=s==='Expired'?'04-03-2026 09:55:32 AM':'28-12-2026 09:55:32 AM';
+ fields[14].textContent=s==='Expired'?'03-03-2026 02:50:32 PM':'27-12-2026 02:50:32 PM';
+ fields[15].textContent=document.getElementById('lbl_formValidUpTo').textContent=date;
+};
+</script></body></html>
